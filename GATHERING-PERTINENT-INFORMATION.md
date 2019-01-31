@@ -40,7 +40,10 @@ The whole arrangement is similar to that of the tracked excavator except that th
 ![wheeled excavator](https://theconstructor.org/wp-content/uploads/2016/07/soil-excavation-machines-wheeled-excavator.jpg)
 
 * Back hoe Excavator
+
 The hoe arrangement is on back side and loader bucket is arranged in front of the vehicle. So two operations digging and loading or lifting is done by hoe and loader. This is moved with the help of wheels.
+
+![black hoe ](https://theconstructor.org/wp-content/uploads/2016/07/back-hoe-excavator.jpg)
 
 * Bulldozer
 
