@@ -82,16 +82,23 @@ The excavating bot will use a tracked robot mechanism for its loco-motion and a 
 ## 1)Servo motors
   Servos motors are controlled by sending an electrical pulse of variable width, or pulse width modulation (PWM) through the control wire. A servo motor can usually only turn 90° in either direction for a total of 180° movement. Basically  servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears.
 
-https://www.jameco.com/jameco/workshop/howitworks/how-servo-motors-work.html
+![servo motor](https://teknolojiprojeleri.com/wp-content/uploads/2018/06/servo-motor-nedir.jpg)
+
+![servo motor](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)
 
 ## 2)Transmitter and receiver
  A transmitter is an electronic device  which produces  radio waves with an antenna. A transmitter can be a separate piece of electronic equipment, or an electrical circuit within another electronic device. A transmitter and a receiver combined in one unit is called a transceiver. A receiver captures radio waves, processes those waves to extract only those waves that are vibrating at the desired frequency.
 
+http://robotechshop.com/wp-content/uploads/2016/04/RF-Transmitter-Receiver-Pair.jpg
+
 ## 3)Chassis
  A transmitter is an electronic device  which produces  radio waves with an antenna. A transmitter can be a separate piece of electronic equipment, or an electrical circuit within another electronic device. A transmitter and a receiver combined in one unit is called a transceiver. A receiver captures radio waves, processes those waves to extract only those waves that are vibrating at the desired frequency.
 
+![chassis](https://cdn.sparkfun.com//assets/parts/4/7/4/5/10336-01.jpg)
+
 ## 4)Arduino
  Arduino is  an open-source electronics  board and the software used to program it. It is designed to make electronics more accessible to designers and for learners  interested in innovating gadgets and solution to every day problems. Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.
+
 
 ## 5)Micro-controller
  Micro controller is control device which incorporates a microprocessor. It contains one or more CPUs with memory and programmable 
@@ -107,7 +114,7 @@ Types of batteries used in robotics
 2. A lithium-polymer battery is  a rechargeable battery of lithium-ion technology using a polymer electrolyte instead of a liquid electrolyte. High conductivity semisolid (gel) polymers form this electrolyte. These batteries provide higher specific energy than other lithium battery types and are used in applications where weight is a critical feature, like mobile devices and radio-controlled aircraft.[1]
 3. A nickel metal hydride battery, abbreviated NiMH or Ni–MH, is a type of rechargeable battery. The chemical reaction at the positive electrode is similar to that of the nickel–cadmium cell (NiCd), with both using nickel oxide hydroxide (Ni-OOH). However, the negative electrodes use a hydrogen-absorbing alloy instead of cadmium. A Ni-MH battery can have two to three times the capacity of an equivalent size Ni-Cd, and its energy density can approach that of a lithium-ion battery.
 
-https://www.google.com/search?client=firefox-b&ei=s-hSXNfOKoravASvhojoAQ&q=types+of+batteries+used+in+robotics&oq=types+of+batteries+used+in+&gs_l=psy-ab.1.3.0l10.140.16615..20120...10.0..5.1086.11530.1j12j8j3j1j3j3j2......0....1..gws-wiz.....0..0i13j0i13i30j0i67j0i131j0i131i67j0i10.qCLEfYovWfc
+
 
 ## 7)Gear box
   Gear box (is also known as transmission system or torque converter) provides controlled application of power. It  is used to change the speed and torque of vehicle according to terrain and load condition. It change the engine speed into torque when vehicle has to climb hill or a steep slope.
@@ -119,6 +126,11 @@ https://www.google.com/search?client=firefox-b&ei=s-hSXNfOKoravASvhojoAQ&q=types
 2)https://www.instructables.com/id/4-Axis-Robot-Arm-DIY/
 
 3)https://theconstructor.org/construction/types-of-soil-excavation-tools-machines/12307/
+
+4)https://www.jameco.com/jameco/workshop/howitworks/how-servo-motors-work.html
+
+5) https://www.google.com/search?client=firefox-b&ei=s-hSXNfOKoravASvhojoAQ&q=types+of+batteries+used+in+robotics&oq=types+of+batteries+used+in+&gs_l=psy-ab.1.3.0l10.140.16615..20120...10.0..5.1086.11530.1j12j8j3j1j3j3j2......0....1..gws-wiz.....0..0i13j0i13i30j0i67j0i131j0i131i67j0i10.qCLEfYovWfc
+
 
 
 
