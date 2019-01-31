@@ -84,7 +84,7 @@ The excavating bot will use a tracked robot mechanism for its loco-motion and a 
 
 ![servo motor](https://teknolojiprojeleri.com/wp-content/uploads/2018/06/servo-motor-nedir.jpg)
 
-![servo motor](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)
+
 
 ## 2)Transmitter and receiver
  A transmitter is an electronic device  which produces  radio waves with an antenna. A transmitter can be a separate piece of electronic equipment, or an electrical circuit within another electronic device. A transmitter and a receiver combined in one unit is called a transceiver. A receiver captures radio waves, processes those waves to extract only those waves that are vibrating at the desired frequency.
@@ -99,6 +99,7 @@ http://robotechshop.com/wp-content/uploads/2016/04/RF-Transmitter-Receiver-Pair.
 ## 4)Arduino
  Arduino is  an open-source electronics  board and the software used to program it. It is designed to make electronics more accessible to designers and for learners  interested in innovating gadgets and solution to every day problems. Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.
 
+![arduino](https://user-images.githubusercontent.com/46992120/52071854-db45db80-25a9-11e9-99b0-2752589bf8ec.jpg)
 
 ## 5)Micro-controller
  Micro controller is control device which incorporates a microprocessor. It contains one or more CPUs with memory and programmable 
