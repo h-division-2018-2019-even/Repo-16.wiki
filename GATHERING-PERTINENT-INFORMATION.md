@@ -105,7 +105,8 @@ http://robotechshop.com/wp-content/uploads/2016/04/RF-Transmitter-Receiver-Pair.
 ## 5)Micro-controller
  Micro controller is control device which incorporates a microprocessor. It contains one or more CPUs with memory and programmable 
 input/output .These are designed for embedded applications, used in personal computers. Microcontrollers are used in automatic  controlled products and devices such as remote controls, toys, power tools ,robots ,etc. 
-![micro-controller](https://www.elprocus.com/wp-content/uploads/2013/02/12.jpg)
+
+![micro-controller](https://user-images.githubusercontent.com/46992120/52072615-5c51a280-25ab-11e9-89af-fab77232585f.jpg)
 
 ## 6)Batteries
 Types of batteries used in robotics
