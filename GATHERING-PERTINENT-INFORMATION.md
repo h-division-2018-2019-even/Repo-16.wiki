@@ -37,6 +37,7 @@
 ![fig 4](https://theconstructor.org/wp-content/uploads/2016/07/soil-excavation-machines-tracked-excavator.jpg)
 
 * **Wheeled excavator**
+
 The whole arrangement is similar to that of the tracked excavator except that the vehicle is able to move with the help of vehicles. This vehicle has a dis-advantage that it can’t move on all surfaces. So, these are generally used in road construction works.
 
 ![wheeled excavator](https://theconstructor.org/wp-content/uploads/2016/07/soil-excavation-machines-wheeled-excavator.jpg)
