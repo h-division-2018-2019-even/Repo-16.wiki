@@ -1,12 +1,12 @@
 # GATHERING PERTINENT INFORMATION
 
-### Excavation bots are machines that are helpful in moving earth, rock or other materials and collecting samples. Excavation bots have a number of important applications in field of exploration, environmental restoration, mining and construction. Excavation bots can also be used to collect samples from moon to study mineralogical composition of the moon's surface, its origin and evolution.
+ Excavation bots are machines that are helpful in moving earth, rock or other materials and collecting samples. Excavation bots have a number of important applications in field of exploration, environmental restoration, mining and construction. Excavation bots can also be used to collect samples from moon to study mineralogical composition of the moon's surface, its origin and evolution.
 
 ## Existing Solutions
 
 ## **1) Hand Tools**
 
-* Spade/Shovel
+*  Spade/Shovel
 
  A spade/shovel is a tool primarily for used for digging. It comprises of a blade and a shaft. Gardeners use a 
            spade for digging. It is designed for the specific task of lifting up and removing dirt. It is mainly used for 
