@@ -90,7 +90,7 @@ The excavating bot will use a tracked robot mechanism for its loco-motion and a 
 ## 2)Transmitter and receiver
  A transmitter is an electronic device  which produces  radio waves with an antenna. A transmitter can be a separate piece of electronic equipment, or an electrical circuit within another electronic device. A transmitter and a receiver combined in one unit is called a transceiver. A receiver captures radio waves, processes those waves to extract only those waves that are vibrating at the desired frequency.
 
-http://robotechshop.com/wp-content/uploads/2016/04/RF-Transmitter-Receiver-Pair.jpg
+![t&r](http://robotechshop.com/wp-content/uploads/2016/04/RF-Transmitter-Receiver-Pair.jpg)
 
 ## 3)Chassis
  A transmitter is an electronic device  which produces  radio waves with an antenna. A transmitter can be a separate piece of electronic equipment, or an electrical circuit within another electronic device. A transmitter and a receiver combined in one unit is called a transceiver. A receiver captures radio waves, processes those waves to extract only those waves that are vibrating at the desired frequency.
@@ -122,6 +122,7 @@ Types of batteries used in robotics
 
 ## 7)Gear box
   Gear box (is also known as transmission system or torque converter) provides controlled application of power. It  is used to change the speed and torque of vehicle according to terrain and load condition. It change the engine speed into torque when vehicle has to climb hill or a steep slope.
+
 ![gear box](https://user-images.githubusercontent.com/46992120/52072408-ed744980-25aa-11e9-9667-ff9aea112b08.jpg)
 
 
