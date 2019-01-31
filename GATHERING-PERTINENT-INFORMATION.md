@@ -121,6 +121,7 @@ Types of batteries used in robotics
 
 ## 7)Gear box
   Gear box (is also known as transmission system or torque converter) provides controlled application of power. It  is used to change the speed and torque of vehicle according to terrain and load condition. It change the engine speed into torque when vehicle has to climb hill or a steep slope.
+![gear box](https://user-images.githubusercontent.com/46992120/52072408-ed744980-25aa-11e9-9667-ff9aea112b08.jpg)
 
 
 ## **References**
