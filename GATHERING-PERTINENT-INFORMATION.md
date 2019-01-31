@@ -78,6 +78,7 @@ The excavating bot will use a tracked robot mechanism for its loco-motion and a 
 ![4.2](https://cdn.instructables.com/FXW/0NW7/IN238JZ4/FXW0NW7IN238JZ4.LARGE.jpg?auto=webp&crop=3:2)
 
 
+
 ## **References**
 1)https://www.instructables.com/id/Tracked-Arduino-Robot/
 
