@@ -83,6 +83,7 @@ The excavating bot will use a tracked robot mechanism for its loco-motion and a 
   Servos motors are controlled by sending an electrical pulse of variable width, or pulse width modulation (PWM) through the control wire. A servo motor can usually only turn 90° in either direction for a total of 180° movement. Basically  servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears.
 
 ![servo motor](https://teknolojiprojeleri.com/wp-content/uploads/2018/06/servo-motor-nedir.jpg)
+![servo](https://user-images.githubusercontent.com/46992120/52072073-4d1e2500-25aa-11e9-98f3-0d8a9bf5d8c7.jpg)
 
 
 
@@ -104,6 +105,7 @@ http://robotechshop.com/wp-content/uploads/2016/04/RF-Transmitter-Receiver-Pair.
 ## 5)Micro-controller
  Micro controller is control device which incorporates a microprocessor. It contains one or more CPUs with memory and programmable 
 input/output .These are designed for embedded applications, used in personal computers. Microcontrollers are used in automatic  controlled products and devices such as remote controls, toys, power tools ,robots ,etc. 
+![micro-controller](https://www.elprocus.com/wp-content/uploads/2013/02/12.jpg)
 
 ## 6)Batteries
 Types of batteries used in robotics
