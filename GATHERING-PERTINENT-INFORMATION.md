@@ -13,8 +13,8 @@ Some of the existing solutions to the given problem are mentioned below:
 
     ![fig.1](https://theconstructor.org/wp-content/uploads/2016/07/soil-excavation-tools-spade.jpg)
 
- ## ** * Hoe **
-          A hoe is an ancient agricultural and horticultural hand tool used in gardening and farming for tilling, weeding, 
+ ##  * **Hoe **
+ A hoe is an ancient agricultural and horticultural hand tool used in gardening and farming for tilling, weeding, 
          or loosening the earth around plants. Hoes come with many different types of blade, depending on the purpose. In 
          farming they are used 
          for creating narrow furrows (drills) and shallow trenches for planting seeds and bulbs ,digging and moving soil.
