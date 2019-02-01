@@ -2,12 +2,37 @@
 ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting sample (mud, sand or gravels) for scientific study. 
 
 ## Questions to Experts
-![as](https://user-images.githubusercontent.com/46992120/52130602-a052af00-2660-11e9-8705-108b8421f8e8.jpg)
 
-![ds](https://user-images.githubusercontent.com/46992120/52130813-34247b00-2661-11e9-8e49-3ef3cf67f457.jpg)
+Questions | Category
+-|-
+What environment is the machine used? | objective
+Should it separate soil and gravels?  | objective
+Should it have storage facility  | objective
+Should it be portable | objective
+Should it be able to dig on an inclined plane  | objective
+How long should the bot run | objective
+Should it be interactive | objective
+What should be the cost of the machine | constraints
+What amount of sample should it be able to carry | constraints
+What should the weight of the bot   | constraints
+How many storage compartments should it contain | constraints
+How deep can it excavate | constraints
+What should the size of the bot | constraints
+Should the machine be wired or wireless? | functions
+What should be its excavating mechanism | functions
+How should the machine be controlled   | functions
+What kind of remote control should be used  | functions
+Should the bot be tracked or wheeled | functions
+Should it be able to detect any obstacles | functions
 
 ## Observation and literature survey
-![sa](https://user-images.githubusercontent.com/46992120/52131051-dc3a4400-2661-11e9-8cd4-6a39f65d99c5.jpg)
+
+Observation and literature survey | Requirements
+-|-
+Wireless communication | Bluetooth 
+Excavation mechanism | Plucker
+Remote control | Mobile
+Obstacle detection | IR sensor
 
 ## Identifying Client's objectives
 * It should be able to move on all types of terrains.
@@ -17,7 +42,13 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 
 Prioritizing the Identified Design Objectives
 
-![da](https://user-images.githubusercontent.com/46992120/52131130-0c81e280-2662-11e9-8e9e-f21b85fab1e1.jpg)
+Objectives | All terrain | Storage compartments| Portable | Long distance travel
+-|-|-|-|-
+All terrain | * | 0 | 1 | 1
+Storage compartments | 1 | * | 1 | 1
+Portable | 0 | 0 | * | 0
+Long distance travel | 0 | 0 | 1 | *
+
 
 ## Ranking the Objectives
 
