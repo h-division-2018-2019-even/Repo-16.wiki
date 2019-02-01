@@ -53,7 +53,7 @@ Long distance travel | 0 | 0 | 1 | *
 ## Ranking the Objectives
 
 * Storage compartments
-* Storage compartments
+* All terrain
 * Long distance travel
 * Portable
 
