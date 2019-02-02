@@ -19,7 +19,6 @@ How many storage compartments should it contain | constraints
 How deep can it excavate | constraints
 What should the size of the bot | constraints
 Should the machine be wired or wireless? | functions
-What should be its excavating mechanism | functions
 How should the machine be controlled   | functions
 What kind of remote control should be used  | functions
 Should the bot be tracked or wheeled | functions
@@ -75,7 +74,6 @@ ISRO in its chandrayaan project is willing to have an autonomous excavation bot 
 ## Identifying functions
 
 * Wireless Communication
-* Excavation mechanism
 * Remote Control
 * Obstacle Detection
 
