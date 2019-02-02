@@ -10,7 +10,7 @@ Should it separate soil and gravels?  | objective
 Should it have storage facility  | objective
 Should it be portable | objective
 Should it be able to dig on an inclined plane  | objective
-How long should the bot run | objective
+How long should the bot run | constraint
 Should it be interactive | objective
 What should be the cost of the machine | constraints
 What amount of sample should it be able to carry | constraints
@@ -81,7 +81,7 @@ ISRO in its chandrayaan project is willing to have an autonomous excavation bot 
 
 ## Version 1.3
 
-ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and should travel long distance, it should be portable it should cost 4000 and should be able to store 2 samples and weight should not exceed 3 kgs and it should dig 5 cm deep and dimensions of the bot should be 33 x 22 cm. The bot should be able to through  wireless communication  and it should be able to control with the help of remote and the it should detect if there are any obstacles.
+ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and should travel long distance, it should be portable it should cost 4000 and should be able to store 2 samples and weight should not exceed 3 kgs and it should dig 5 cm deep and dimensions of the bot should be 33 x 22 cm. The bot should be able to operate the tool through  wireless communication  and it should be able to control with the help of remote and the it should detect if there are any obstacles.
 
 
 
