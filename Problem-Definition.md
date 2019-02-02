@@ -37,7 +37,7 @@ Obstacle detection | IR sensor
 * It should be portable.
 * It should be able to travel as far as possible.
 
-##Prioritizing the Identified Design Objectives
+**Prioritizing the Identified Design Objectives**
 
 Objectives | All terrain | Storage compartments| Portable | Long distance travel
 -|-|-|-|-
