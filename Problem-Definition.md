@@ -33,18 +33,17 @@ Obstacle detection | IR sensor
 
 ## Identifying Client's objectives
 * It should be able to move on all types of terrains.
-* It should have a storage compartment.
-* It should be portable.
-* It should be able to travel as far as possible.
+* It should have safe storage compartment.
+* It should be portable
 
 **Prioritizing the Identified Design Objectives**
 
-Objectives | All terrain | Storage compartments| Portable | Long distance travel
+Objectives | All terrain | Safe Storage compartments| Portable | Long distance travel
 -|-|-|-|-
 All terrain | * | 0 | 1 | 1
-Storage compartments | 1 | * | 1 | 1
+Safe Storage compartments | 1 | * | 1 | 1
 Portable | 0 | 0 | * | 0
-Long distance travel | 0 | 0 | 1 | *
+
 
 
 ## Ranking the Objectives
