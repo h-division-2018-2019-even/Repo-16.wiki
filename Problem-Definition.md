@@ -51,11 +51,10 @@ Long distance travel | 0 | 0 | 1 | *
 
 * Storage compartments
 * All terrain
-* Long distance travel
 * Portable
 
 ## Version 1.1
-ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and should travel long distance, it should be portable.
+ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and it should be portable.
 
 ## Identifying constraints
 
@@ -67,18 +66,19 @@ ISRO in its chandrayaan project is willing to have an autonomous excavation bot 
 
 ## Version 1.2
 
-ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and should travel long distance, it should be portable it should not cost more than 4000 and should be able to store minimum of 2 types of samples and weight should not exceed 3 kgs and it should dig 5 cm deep and dimensions of the bot should be 33 x 22 cm.
+ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and it should be portable it should not cost more than 4000 and should be able to store minimum of 2 types of samples and weight should not exceed 3 kgs and it should dig 5 cm deep and dimensions of the bot should be 33 x 22 cm.
 
 ## Identifying functions
 
-* Wireless Communication
-* Remote Control
 * Obstacle Detection 
-* Tracked
+* Tracked bot-continuous band of tracked plates driven by wheels
+* It should be able to dig/excavate
+* It should be able to collect the sample
+* It should be able to store the sample
 
 ## Version 1.3
 
-ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and should travel long distance, it should be portable it should not cost more than 4000 and should be able to store minimum of 2 types of samples and weight should not exceed 3 kgs and it should dig 5 cm deep and dimensions of the bot should be 33 x 22 cm. The bot should be able to operate the tool through  wireless communication  and it should be able to control with the help of remote and the it should detect if there are any obstacles and it should be tracked.
+ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and it should be portable it should not cost more than 4000 and should be able to store minimum of 2 types of samples and weight should not exceed 3 kgs and it should dig 5 cm deep and dimensions of the bot should be 33 x 22 cm. The bot should be able to detect if there are any obstacles and it should be tracked i.e.,use continuous tracked plates which are driven by wheels,the bot should be able to dig or excavate and should be able to collect and store the sample.
 
 
 
