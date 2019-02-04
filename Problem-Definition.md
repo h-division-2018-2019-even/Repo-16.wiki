@@ -5,11 +5,12 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 
 Questions | Answers | Category
 -|-|-
-What environment is the machine used? | Move on all types of Terrains | Objective
+What environment is the machine used? | Be able to move on rough and uneven terrains | Objective
 Should it separate soil and gravels?  | No | Objective
 Should it have storage facility? | Yes | Objective
 Should it be portable? | Portable | Objective
 Should it be able to dig on an inclined plane?  | No | Objective
+Should the machine be wired or wireless? | Wireless | Objective
 How long should the bot run? | As long as it is possible | Constraint
 What should be the cost of the machine? | Maximum 4000 | Constraint
 What amount of sample should it be able to carry? |Minimum of two samples | Constraint
@@ -17,7 +18,6 @@ What should be the weight of the bot?   | Maximum of 3kgs | Constraint
 How many storage compartments should it contain? | Minimum of 2 | Constraint
 How deep can it excavate? | 5cms | Constraint
 What should be the size of the bot? | Maximum of 33x22 cm | Constraint
-Should the machine be wired or wireless? | Wireless | Function
 How should the machine be controlled?   | Bluetooth control | Function
 What kind of remote control should be used?  | Mobile Bluetooth | Function
 Should the bot be tracked or wheeled? | Tracked | Function
@@ -32,28 +32,30 @@ Remote control | Mobile
 Obstacle detection | IR sensor
 
 ## Identifying Client's objectives
-* It should be able to move on all types of terrains.
+* It should be able to move on rough and uneven terrains.
 * It should have safe storage compartment.
 * It should be portable
+* Wireless communication
 
 **Prioritizing the Identified Design Objectives**
 
-Objectives | All terrain | Safe Storage compartments| Portable | Long distance travel
+Objectives | move on rough and uneven terrains | Safe Storage compartments| Portable | Wireless communication
 -|-|-|-|-
-All terrain | * | 0 | 1 | 1
-Safe Storage compartments | 1 | * | 1 | 1
-Portable | 0 | 0 | * | 0
+move on rough and uneven terrains | * | 0 | 1 |
+Safe Storage compartments | 1 | * | 1 |
+Portable | 0 | 0 | * |
+Wireless communication |  |  |  |
 
 
 
 ## Ranking the Objectives
 
 * Storage compartments
-* All terrain
+*  move on rough and uneven terrains
 * Portable
 
 ## Version 1.1
-ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and it should be portable.
+ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on rough and uneven terrains and it should be portable.
 
 ## Identifying constraints
 
@@ -65,7 +67,7 @@ ISRO in its chandrayaan project is willing to have an autonomous excavation bot 
 
 ## Version 1.2
 
-ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and it should be portable it should not cost more than 4000 and should be able to store minimum of 2 types of samples and weight should not exceed 3 kgs and it should dig 5 cm deep and dimensions of the bot should be 33 x 22 cm.
+ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on rough and uneven terrains and it should be portable it should not cost more than 4000 and should be able to store minimum of 2 types of samples and weight should not exceed 3 kgs and it should dig 5 cm deep and dimensions of the bot should be 33 x 22 cm.
 
 ## Identifying functions
 
@@ -77,7 +79,7 @@ ISRO in its chandrayaan project is willing to have an autonomous excavation bot 
 
 ## Version 1.3
 
-ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on all terrains and it should be portable it should not cost more than 4000 and should be able to store minimum of 2 types of samples and weight should not exceed 3 kgs and it should dig 5 cm deep and dimensions of the bot should be 33 x 22 cm. The bot should be able to detect if there are any obstacles and it should be tracked i.e.,use continuous tracked plates which are driven by wheels,the bot should be able to dig or excavate and should be able to collect and store the sample.
+ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on rough and uneven terrains and it should be portable it should not cost more than 4000 and should be able to store minimum of 2 types of samples and weight should not exceed 3 kgs and it should dig 5 cm deep and dimensions of the bot should be 33 x 22 cm. The bot should be able to detect if there are any obstacles and it should be tracked i.e.,use continuous tracked plates which are driven by wheels,the bot should be able to dig or excavate and should be able to collect and store the sample.
 
 
 
