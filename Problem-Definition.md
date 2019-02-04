@@ -13,10 +13,10 @@ Should it be able to dig on an inclined plane?  | No | Objective
 How long should the bot run? | As long as it is possible | Constraint
 What should be the cost of the machine? | Maximum 4000 | Constraint
 What amount of sample should it be able to carry? |Minimum of two samples | Constraint
-What should the weight of the bot?   | Maximum of 3kgs | Constraint
+What should be the weight of the bot?   | Maximum of 3kgs | Constraint
 How many storage compartments should it contain? | Minimum of 2 | Constraint
 How deep can it excavate? | 5cms | Constraint
-What should the size of the bot? | Maximum of 33x22 cm | Constraint
+What should be the size of the bot? | Maximum of 33x22 cm | Constraint
 Should the machine be wired or wireless? | Wireless | Function
 How should the machine be controlled?   | Bluetooth control | Function
 What kind of remote control should be used?  | Mobile Bluetooth | Function
