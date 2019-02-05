@@ -11,6 +11,9 @@ Should it have storage facility? | Yes | Objective
 Should it be portable? | Portable | Objective
 Should it be able to dig on an inclined plane?  | No | Objective
 Should the machine be wired or wireless? | Wireless | Objective
+Should it be manually controlled or automatic? | Semi-automatic | Objective
+What should be the power supply | DC source | Objective
+Should the robot be rugged in nature? | Yes | Objective
 How long should the bot run? | As long as it is possible | Constraint
 What should be the cost of the machine? | Maximum 4000 | Constraint
 What amount of sample should it be able to carry? |Minimum of two samples | Constraint
@@ -18,24 +21,30 @@ What should be the weight of the bot?   | Maximum of 3kgs | Constraint
 How many storage compartments should it contain? | Minimum of 2 | Constraint
 How deep can it excavate? | 5cms | Constraint
 What should be the size of the bot? | Maximum of 33x22 cm | Constraint
-How should the machine be controlled?   | Bluetooth control | Function
-What kind of remote control should be used?  | Mobile Bluetooth | Function
+How should the machine be controlled?   | Bluetooth controlled | Function
 Should the bot be tracked or wheeled? | Tracked | Function
 Should it be able to detect any obstacles? | Yes | Function
+What should be the purpose of the bot? | To excavate | Function
+Should it be able to collect sample? | Yes | Function
+Should it be able to store sample? | Yes | Function 
 
 ## Observation and literature survey
 
 Observation and literature survey | Requirements
 -|-
-Wireless communication | Bluetooth 
-Remote control | Mobile
-Obstacle detection | IR sensor
+Based on power source | DC supply
+Based on cost in competing products in market | The bot should not cost more than 4000
+Based on transportability | Bot should not exceed 3 kgs of weight
+Based on storage facility | The bot should contain minimum of two storage compartments
+Based on mode of operation | Wireless and semi-automatic
+
 
 ## Identifying Client's objectives
-* It should be able to move on rough and uneven terrains.
-* It should have safe storage compartment.
+* It should be able to move on rough and uneven terrains
+* It should have safe storage compartment
 * It should be portable
 * Wireless communication
+* It should be rugged in nature
 
 **Prioritizing the Identified Design Objectives**
 
@@ -52,7 +61,7 @@ Wireless communication |  |  |  |
 
 * Storage compartments
 *  move on rough and uneven terrains
-* Portable
+* Portable 
 
 ## Version 1.1
 ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and storing it and be able to move on rough and uneven terrains and it should be portable.
