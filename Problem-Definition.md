@@ -43,7 +43,6 @@ Based on mode of operation | Wireless and semi-automatic
 * It should be able to move on rough and uneven terrains
 * It should have safe storage compartment
 * It should be portable
-* Wireless communication
 * It should be rugged in nature
 
 **Prioritizing the Identified Design Objectives**
