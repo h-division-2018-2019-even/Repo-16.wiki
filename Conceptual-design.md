@@ -33,7 +33,7 @@ Black box:
 
  |Function|Mean1|Mean2|Mean3|Mean4|
  |:-------|:---------|:-------|:-------|:-------|
- |User controlled interface |LED|Beeper|Siren|notification or connected mobile|
+ |User controlled interface |LED|Beeper|Siren|Notification or connected mobile|
  |Motion of the Bot |Tracked wheeler|Wheels|Spider legged|Crawler|
  |Excavation tool|Power shorel|Back hoe|Suction|3-toothed plucker|
  |Obstacle detection|IR sensor|Ultrasonic sensor|Magnetic sensor|Acustic sensor(mechanical waves|
