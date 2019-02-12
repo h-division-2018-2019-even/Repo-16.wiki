@@ -20,7 +20,7 @@ Black box:
  -|Digging
  -|Collects thee samples
 4.Command the Bot to store collected samples | stores collected sample
-5.commond the Bot to return | Bot returns
+5.Commond the Bot to return | Bot returns
               
 ****Functional Tree**** 
 
@@ -29,3 +29,5 @@ Black box:
 **Glass Box**                   
                 
   
+**Morphological Chart**
+ 
