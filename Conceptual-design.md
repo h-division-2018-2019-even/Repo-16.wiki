@@ -22,6 +22,9 @@ Black box:
 4.Command the Bot to store collected samples | stores collected sample
 5.commond the Bot to return | Bot returns
               
-                      
+****Functional Tree**** 
+
+![screenshot 10](https://user-images.githubusercontent.com/46992120/52633245-c7737100-2ee9-11e9-96b0-56ff661ab062.png)
+                   
                 
   
