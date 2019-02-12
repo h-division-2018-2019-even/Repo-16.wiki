@@ -30,4 +30,4 @@ Black box:
                 
   
 **Morphological Chart**
- 
+ User controlled | LED | Beeper | Siren | notification or connected mobile
