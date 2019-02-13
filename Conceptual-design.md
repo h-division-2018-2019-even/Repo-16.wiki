@@ -1,9 +1,9 @@
-# ## # Black box:
+# Black box:
 
 
 ![black box](https://user-images.githubusercontent.com/46992120/52619620-2c1dd400-2ec8-11e9-8eff-cdaef67d67bf.png)
 
-**List of main function**:
+ **List of main function**:
 
 * Obstacle detection
 * Movement tracked
@@ -12,7 +12,7 @@
 * Store the sample
 
 
-**User Interaction-System Behaviour**
+ **User Interaction-System Behaviour**
 
 **User Interaction** | **System Behaviour**
 -|-
@@ -25,7 +25,7 @@
 4.Command the Bot to store collected samples | stores collected sample
 5.Commond the Bot to return | Bot returns
               
-****Functional Tree**** 
+ ****Functional Tree**** 
 
 ![screenshot 10](https://user-images.githubusercontent.com/46992120/52633245-c7737100-2ee9-11e9-96b0-56ff661ab062.png)
 
@@ -33,7 +33,7 @@
   ![screenshot 6](https://user-images.githubusercontent.com/46992120/52702874-19c49880-2fa3-11e9-8cf3-168a576db90c.png)
               
   
-**Morphological Chart**
+ **Morphological Chart**
 
  |Function|Mean1|Mean2|Mean3|Mean4|
  |:-------|:---------|:-------|:-------|:-------|
@@ -44,7 +44,7 @@
  |Arm movement|Jointed-arm/articulated|Scara|Cartesion|Spherical arm|
 
 
- **Conceptual models**
+  **Conceptual models**
 
 
  Conceptual design 1:
