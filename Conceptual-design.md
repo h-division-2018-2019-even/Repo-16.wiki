@@ -60,6 +60,8 @@ Black box:
  Conceptual design 3:
   ![bot4](https://user-images.githubusercontent.com/46992120/52719017-c23a2300-2fca-11e9-9b93-212be5fd539f.jpg)
 
+  The movement of the bot is through spider legs. The sample is collected through suction and obstacles are detected through magnetic sensor. The arm movement is through scara.
+
 Conceptual design 4:
  ![bot5](https://user-images.githubusercontent.com/46992120/52719022-c6664080-2fca-11e9-95da-5aaa927f2f7f.jpg)
 
