@@ -49,6 +49,13 @@ Black box:
 
  Conceptual design 2:
  ![bot2](https://user-images.githubusercontent.com/46992120/52718942-9b7bec80-2fca-11e9-9962-c6dcab942857.jpg)
+ 
+ Conceptual design 3:
+  ![bot4](https://user-images.githubusercontent.com/46992120/52719017-c23a2300-2fca-11e9-9b93-212be5fd539f.jpg)
+
+Conceptual design 4:
+ ![bot5](https://user-images.githubusercontent.com/46992120/52719022-c6664080-2fca-11e9-95da-5aaa927f2f7f.jpg)
+
 
 
 
