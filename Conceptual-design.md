@@ -1,4 +1,4 @@
-  Black box:**
+ **Black box:**
 
 
 ![black box](https://user-images.githubusercontent.com/46992120/52619620-2c1dd400-2ec8-11e9-8eff-cdaef67d67bf.png)
@@ -50,35 +50,35 @@
  Conceptual design 1:
  ![bot1](https://user-images.githubusercontent.com/46992120/52718751-29a3a300-2fca-11e9-8f1c-2e369dbf95a1.jpg)
 
- 1.The movement of the bot is through tracked wheels 
- 2.To pick up the sample-3 Toothed claw 
- 3.The obstacle detection-IR sensor 
- 4.Movement of the bot arms-articulated. 
+ 1. The movement of the bot is through tracked wheels 
+ 2. To pick up the sample-3 Toothed claw 
+ 3. The obstacle detection-IR sensor 
+ 4. Movement of the bot arms-articulated. 
 
  Conceptual design 2:
  ![bot2](https://user-images.githubusercontent.com/46992120/52718942-9b7bec80-2fca-11e9-9962-c6dcab942857.jpg)
 
- 1.The movement of the bot is through tyres
+ 1. The movement of the bot is through tyres
  2. The sample is collected through back hoe
  3. Obstacle detection-ultrasonic sensor
- 4.Movement of bot arms-articulated
+ 4. Movement of bot arms-articulated
  
  Conceptual design 3:
   ![bot4](https://user-images.githubusercontent.com/46992120/52719017-c23a2300-2fca-11e9-9b93-212be5fd539f.jpg)
 
-  1.The movement of the bot is through spider legged system
-  2.The sample is collected through suction tube 
-  3.Obstacles detection-magnetic sensor
-  4.Movement of the bot arms-scara  
+  1. The movement of the bot is through spider legged system
+  2. The sample is collected through suction tube 
+  3. Obstacles detection-magnetic sensor
+  4. Movement of the bot arms-scara  
 
 Conceptual design 4:
  ![bot5](https://user-images.githubusercontent.com/46992120/52719022-c6664080-2fca-11e9-95da-5aaa927f2f7f.jpg)
 
 
-  1.The movement of the bot is through crawler system.
-  2.The sample is collected with help of power shovel 
-  3.Obstacles detection- acustic sensor. 
-  4.Movement of the bot arms- articulated
+  1. The movement of the bot is through crawler system.
+  2. The sample is collected with help of power shovel 
+  3. Obstacles detection- acustic sensor. 
+  4. Movement of the bot arms- articulated
 
 
 
