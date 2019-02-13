@@ -35,7 +35,7 @@ Black box:
  |:-------|:---------|:-------|:-------|:-------|
  |User controlled interface |LED|Beeper|Siren|Notification or connected mobile|
  |Motion of the Bot |Tracked wheeler|Wheels|Spider legged|Crawler|
- |Excavation tool|Power shorel|Back hoe|Suction|3-toothed claw|
+ |Excavation tool|Power shovel|Back hoe|Suction|3-toothed claw|
  |Obstacle detection|IR sensor|Ultrasonic sensor|Magnetic sensor|Acustic sensor(mechanical waves)|
  |Arm movement|Jointed-arm/articulated|Scara|Cartesion|Spherical arm|
 
