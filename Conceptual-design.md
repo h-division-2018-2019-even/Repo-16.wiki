@@ -41,10 +41,10 @@
  |Motion of the Bot |Tracked wheeler|Tyres|Spider legged|Crawler|
  |Excavation tool|Power shovel|Back hoe|Suction|3-toothed claw|
  |Obstacle detection|IR sensor|Ultrasonic sensor|Magnetic sensor|Acustic sensor(mechanical waves)|
- |Arm movement|Jointed-arm/articulated|Scara|Cartesion|Spherical arm|
+ |Arm movement|Jointed-arm/articulated|Scara|Cartesian|Spherical arm|
 
 
-  **Conceptual models**
+   **Conceptual models**
 
 
  Conceptual design 1:
