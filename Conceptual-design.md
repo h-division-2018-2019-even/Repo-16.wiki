@@ -11,7 +11,10 @@ Black box:
 * Collect sample
 * Store the sample
 
-**User Intraction** | System Behaviour
+
+**User Interaction-System Behaviour**
+
+**User Interaction** | **System Behaviour**
 -|-
 1.Start the Bot | LED light indication in Bot
   -|  Indication in mobile
