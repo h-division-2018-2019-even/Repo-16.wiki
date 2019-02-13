@@ -27,7 +27,8 @@ Black box:
 ![screenshot 10](https://user-images.githubusercontent.com/46992120/52633245-c7737100-2ee9-11e9-96b0-56ff661ab062.png)
 
 **Glass Box**                   
-                
+  ![screenshot 6](https://user-images.githubusercontent.com/46992120/52702874-19c49880-2fa3-11e9-8cf3-168a576db90c.png)
+              
   
 **Morphological Chart**
 
