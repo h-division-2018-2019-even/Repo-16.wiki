@@ -54,6 +54,8 @@ Black box:
 
  Conceptual design 2:
  ![bot2](https://user-images.githubusercontent.com/46992120/52718942-9b7bec80-2fca-11e9-9962-c6dcab942857.jpg)
+
+ The movement of the bot is through wheels. The sample is collected through back hoe and the obstacle is detected by ultrasonic sensor. The movement of arm is through Cartesian.
  
  Conceptual design 3:
   ![bot4](https://user-images.githubusercontent.com/46992120/52719017-c23a2300-2fca-11e9-9b93-212be5fd539f.jpg)
