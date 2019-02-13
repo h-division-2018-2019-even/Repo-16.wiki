@@ -40,3 +40,16 @@ Black box:
  |Obstacle detection|IR sensor|Ultrasonic sensor|Magnetic sensor|Acustic sensor(mechanical waves)|
  |Arm movement|Jointed-arm/articulated|Scara|Cartesion|Spherical arm|
 
+
+ **Conceptual models**
+
+
+ Conceptual design 1:
+ ![bot1](https://user-images.githubusercontent.com/46992120/52718751-29a3a300-2fca-11e9-8f1c-2e369dbf95a1.jpg)
+
+ Conceptual design 2:
+
+
+
+ 
+
