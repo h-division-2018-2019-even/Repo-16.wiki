@@ -3,9 +3,6 @@ Black box:
 
 ![black box](https://user-images.githubusercontent.com/46992120/52619620-2c1dd400-2ec8-11e9-8eff-cdaef67d67bf.png)
 
-
-
-
 **List of main function**:
 
 * Obstacle detection
@@ -13,9 +10,6 @@ Black box:
 * Dig/excavate
 * Collect sample
 * Store the sample
-
-
-
 
 
 **User Interaction-System Behaviour**
@@ -30,22 +24,13 @@ Black box:
  -|Collects thee samples
 4.Command the Bot to store collected samples | stores collected sample
 5.Commond the Bot to return | Bot returns
-
-
-
               
 ****Functional Tree**** 
 
 ![screenshot 10](https://user-images.githubusercontent.com/46992120/52633245-c7737100-2ee9-11e9-96b0-56ff661ab062.png)
 
-
-
-
 **Glass Box**                   
   ![screenshot 6](https://user-images.githubusercontent.com/46992120/52702874-19c49880-2fa3-11e9-8cf3-168a576db90c.png)
-
-
-
               
   
 **Morphological Chart**
@@ -57,9 +42,6 @@ Black box:
  |Excavation tool|Power shovel|Back hoe|Suction|3-toothed claw|
  |Obstacle detection|IR sensor|Ultrasonic sensor|Magnetic sensor|Acustic sensor(mechanical waves)|
  |Arm movement|Jointed-arm/articulated|Scara|Cartesion|Spherical arm|
-
-
-
 
 
  **Conceptual models**
