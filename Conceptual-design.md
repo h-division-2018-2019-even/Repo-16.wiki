@@ -50,6 +50,8 @@ Black box:
  Conceptual design 1:
  ![bot1](https://user-images.githubusercontent.com/46992120/52718751-29a3a300-2fca-11e9-8f1c-2e369dbf95a1.jpg)
 
+ The movement of the bot is by Tracked wheels to pick the detected objects.3 toothed claw is been used.The obstacle detection is by IR sensor and the movement of the arm is through articulated. 
+
  Conceptual design 2:
  ![bot2](https://user-images.githubusercontent.com/46992120/52718942-9b7bec80-2fca-11e9-9962-c6dcab942857.jpg)
  
