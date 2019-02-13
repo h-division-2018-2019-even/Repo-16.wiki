@@ -66,6 +66,9 @@ Conceptual design 4:
  ![bot5](https://user-images.githubusercontent.com/46992120/52719022-c6664080-2fca-11e9-95da-5aaa927f2f7f.jpg)
 
 
+  The movement of the bot is through crawler.The sample is collected through power shovel and obstacles are detected through acustic sensor. The arm movement is through Cartesian or spherical arm.
+
+
 
 
 
