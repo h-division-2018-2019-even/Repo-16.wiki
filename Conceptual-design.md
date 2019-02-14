@@ -37,7 +37,7 @@
 
  |Function|Mean1|Mean2|Mean3|Mean4|
  |:-------|:---------|:-------|:-------|:-------|
- |User controlled interface |LED |Beeper|Siren|Notification or connected mobile|
+ |User controlled interface | ![download](https://user-images.githubusercontent.com/46990854/52767562-e5a7b100-3050-11e9-8c60-5dd878ba0de7.jpg) LED | ![d47c3c5e-1f00-46f2-954f-5083834b43aa](https://user-images.githubusercontent.com/46990854/52767659-2a334c80-3051-11e9-8fa1-8e7ef823a7ad.JPG) Beeper|Siren|Notification or connected mobile|
  |Motion of the Bot |Tracked wheeler|Tyres|Spider legged|Crawler|
  |Excavation tool|Power shovel|Back hoe|Suction|3-toothed claw|
  |Obstacle detection|IR sensor|Ultrasonic sensor|Magnetic sensor|Acustic sensor(mechanical waves)|
