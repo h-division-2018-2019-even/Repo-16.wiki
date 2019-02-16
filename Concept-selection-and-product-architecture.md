@@ -10,19 +10,19 @@
 
 Objectives | Weightage
 -|-
-Move on rough and uneven terrains | 
-Safe storage | 
-Portability | 
-Rugged | 
+Move on rough and uneven terrains | 8
+Safe storage | 7
+Portability | 6
+Rugged | 5
 
 
 ### PUGH chart
 Objectives | Weightage | Design idea 1 | Design idea 2 | Design idea 3 | Design idea 4
 -|-|-|-|-|-
-Move on rough and uneven terrains | | | | |
-Safe storage | | | | |
-Portability | | | | |
-Rugged | | | | |
+Move on rough and uneven terrains |8 |++ |+ |datum |0
+Safe storage |7 | | |datum |
+Portability |6 | | | datum|
+Rugged |5| | | datum|
 
 
 ### The best concept selected is:
