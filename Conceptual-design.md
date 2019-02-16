@@ -39,7 +39,7 @@
  |:-------|:---------|:-------|:-------|:-------|
  |User controlled interface | ![download](https://user-images.githubusercontent.com/46990854/52767562-e5a7b100-3050-11e9-8c60-5dd878ba0de7.jpg) LED | ![d47c3c5e-1f00-46f2-954f-5083834b43aa](https://user-images.githubusercontent.com/46990854/52767659-2a334c80-3051-11e9-8fa1-8e7ef823a7ad.JPG) Beeper|![41imjgcgnrl _sy450_](https://user-images.githubusercontent.com/46990854/52767725-5ea70880-3051-11e9-9ef9-1df2b2d6b8ff.jpg) Siren|![bluetooth_hero_550x570](https://user-images.githubusercontent.com/46990854/52769100-4f29be80-3055-11e9-8849-8476eda0d3ae.jpg) Notification or connected mobile|
  |Motion of the Bot |![caterpillar_tracked_vehicles_chassis_motor_assembly](https://user-images.githubusercontent.com/46990854/52767834-a62d9480-3051-11e9-9cc0-226aee562aec.jpg) Tracked wheeler|![sv_0514_mcgomb_figure03](https://user-images.githubusercontent.com/46990854/52767943-f86eb580-3051-11e9-8cb4-09b95ba48d14.jpg) Tyres|![download 1](https://user-images.githubusercontent.com/46990854/52767992-1b996500-3052-11e9-9756-fca8930ca4b4.jpg) Spider legged|Crawler|
- |Excavation tool| Wheeled trencher | Caterpillar trencher | Bucket | Scraper  |
+ |Excavation tool| Wheeled trencher ![wheeltrencher_8000-1 2](https://user-images.githubusercontent.com/46992120/52900046-4680e600-3217-11e9-9fad-43465ec294d1.jpg)| Caterpillar trencher ![caterpillar trencher](https://user-images.githubusercontent.com/46992120/52900048-497bd680-3217-11e9-86b6-99f9eee7b992.jpg)| Bucket ![excavator-bucket](https://user-images.githubusercontent.com/46992120/52900041-3ff26e80-3217-11e9-9a3a-c9a512e60bbe.jpg)| Scraper|
  |Obstacle detection|IR sensor ![ir-sensor-module-for-arduino-2f-rasberry-pi-500x500](https://user-images.githubusercontent.com/46990854/52768158-a67a5f80-3052-11e9-9331-4ad228d53adf.jpg)|![how-ultrasonic-sensor-works](https://user-images.githubusercontent.com/46990854/52768103-7a5ede80-3052-11e9-8816-74a499b1e595.jpg) Ultrasonic sensor|![33350-img_3207](https://user-images.githubusercontent.com/46990854/52772710-36bea180-305f-11e9-92e1-255629d9ad4a.jpg) Magnetic sensor|Acustic sensor(mechanical waves)|
 |
 
@@ -79,6 +79,8 @@ Conceptual design 4:
   2. The sample is collected with help of power shovel 
   3. Obstacles detection- acustic sensor. 
   4. Movement of the bot arms- articulated
+
+
 
 
 
