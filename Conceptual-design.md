@@ -53,9 +53,7 @@
 
 
   Conceptual design 2:
-   ![concept2](https://user-images.githubusercontent.com/46992120/52900297-42a29300-321a-11e9-9d15-b1eeb73a2b9b.jpg)
-
-
+  
   Conceptual design 3:
   ![concept3](https://user-images.githubusercontent.com/46992120/52900300-459d8380-321a-11e9-905c-2cb9c581ed71.jpg)
 
