@@ -50,7 +50,7 @@ Design idea no| Objective | Score given |Justification
 
 Design idea no| Objective | Score given |Justification
 -|-|-|-
-4| Move on rough and uneven terrains|0| 
+4| Move on rough and uneven terrains|0| Wheels perform better.
 -|Safe storage |0 | 
 -|Portability  |-6 | 
 -|Rugged  |-5| 
