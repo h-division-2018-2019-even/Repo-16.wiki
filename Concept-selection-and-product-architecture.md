@@ -32,6 +32,8 @@ Total||10|26||-11
 
 
 
+## Justifications:
+
 Design idea no| Objective | Score given |Justification
 -|-|-|-
 1| Move on rough and uneven terrains| 16| Crawler is good for rough & uneven terrains. 
