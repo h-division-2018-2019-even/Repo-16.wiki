@@ -23,9 +23,9 @@ Move on rough and uneven terrains |8 |++ |0 |datum |0
 Safe storage |7 | 0|++ |datum |0
 Portability |6 |-|++ | datum|-
 Rugged |5| 0|0| datum|-
-+Score|-|16|26|-|0
--Score|-|6|0|-|-11
-Total|-|10|26|-|-11
++Score||16|26||0
+-Score||6|0||-11
+Total||10|26||-11
 
 
 ### The best concept selected is: Design 2
@@ -35,25 +35,25 @@ Total|-|10|26|-|-11
 Design idea no| Objective | Score given |Justification
 -|-|-|-
 1| Move on rough and uneven terrains| 16| 
--|Safe storage | | 
--|Portability  | | 
--|Rugged  | | 
+-|Safe storage |0 | 
+-|Portability  | -6| 
+-|Rugged  |0| 
 
 
 
 Design idea no| Objective | Score given |Justification
 -|-|-|-
-2| Move on rough and uneven terrains| | 
--|Safe storage | | 
--|Portability  | | 
--|Rugged  | | 
+2| Move on rough and uneven terrains|0 | 
+-|Safe storage |14| 
+-|Portability  |12| 
+-|Rugged  |0| 
 
 Design idea no| Objective | Score given |Justification
 -|-|-|-
-4| Move on rough and uneven terrains| | 
--|Safe storage | | 
--|Portability  | | 
--|Rugged  | | 
+4| Move on rough and uneven terrains|0| 
+-|Safe storage |0 | 
+-|Portability  |-6 | 
+-|Rugged  |-5| 
 
 
 
