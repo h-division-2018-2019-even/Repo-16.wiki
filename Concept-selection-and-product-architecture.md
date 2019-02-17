@@ -51,9 +51,9 @@ Design idea no| Objective | Score given |Justification
 Design idea no| Objective | Score given |Justification
 -|-|-|-
 4| Move on rough and uneven terrains|0| Wheels perform better.
--|Safe storage |0 | 
--|Portability  |-6 | 
--|Rugged  |-5| 
+-|Safe storage |0 | Storage facility is same as that of the datum.
+-|Portability  |-6 | Includes complicated mechanism. 
+-|Rugged  |-5| Stability of the bot is less when compared to the datum.
 
 
 
