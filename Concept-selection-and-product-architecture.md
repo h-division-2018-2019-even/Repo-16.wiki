@@ -61,10 +61,10 @@ Design idea no| Objective | Score given |Justification
 
 Sl.no. | Sub system name
 -|-
-1|
-2|
-3|
-4|
+1| Commandment
+2| Obstacle Detection
+3| Digging
+4| Storage
 
 
 
