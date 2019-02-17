@@ -34,10 +34,10 @@ Total||10|26||-11
 
 Design idea no| Objective | Score given |Justification
 -|-|-|-
-1| Move on rough and uneven terrains| 16| 
--|Safe storage |0 | 
--|Portability  | -6| 
--|Rugged  |0| 
+1| Move on rough and uneven terrains| 16| Crawler is good for rough & uneven terrains. 
+-|Safe storage |0 | There is no proper safety for storage of samples. 
+-|Portability  | -6| Heaviest among all.
+-|Rugged  |0| Stability is same as the datum.
 
 
 
