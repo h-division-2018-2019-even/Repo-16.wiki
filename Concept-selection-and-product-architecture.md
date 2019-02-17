@@ -78,32 +78,32 @@ Data interaction | 1 | 0 | 1 |
 Material interaction | 1 | 1 | 1 |
 Spatial interaction | 0 | 1 | 1 |  
 
-## Sub system 2
+## Sub system 2:Obstacle detection
 
-2|  Sub system 1 |  Sub system 3 |  Sub system 4
+2|  Commandment |  Digging |  Storage
 -|-|-|-
-Energy interaction | | | |
-Data interaction | | | |
-Material interaction | | | |
-Spatial interaction | | | |  
+Energy interaction | 1 | 0 | 0 |
+Data interaction | 1 | 1 | 1 |
+Material interaction | 0 | 1 | 1 |
+Spatial interaction | 0 | 1 | 1 |  
 
-## Sub system 3
+## Sub system 3:Digging
 
-3|  Sub system 1 |  Sub system 2 |  Sub system 4
+3|  Commandment |  Obstacle |  Storage
 -|-|-|-
-Energy interaction | | | |
-Data interaction | | | |
-Material interaction | | | |
-Spatial interaction | | | |  
+Energy interaction | 1 | 1 | 0 |
+Data interaction | 1 | 1 | 1 |
+Material interaction | 0 | 1 | 1 |
+Spatial interaction | 0 | 1 | 1 |  
 
-## Sub system 4
+## Sub system 4:Storage
 
-4|  Sub system 1 |  Sub system 2 |  Sub system 3
+4|  Commandment |  Obstacle detection |  Digging
 -|-|-|-
-Energy interaction | | | |
-Data interaction | | | |
-Material interaction | | | |
-Spatial interaction | | | |  
+Energy interaction | 1 | 1 | 1 |
+Data interaction | 1 | 1 | 1 |
+Material interaction | 0 | 1 | 1 |
+Spatial interaction | 0 | 1 | 1|  
 
 
 
