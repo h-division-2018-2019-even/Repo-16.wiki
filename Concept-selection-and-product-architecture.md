@@ -37,16 +37,16 @@ Design idea no| Objective | Score given |Justification
 1| Move on rough and uneven terrains| 16| Crawler is good for rough & uneven terrains. 
 -|Safe storage |0 | There is no proper safety for storage of samples. 
 -|Portability  | -6| Heaviest among all.
--|Rugged  |0| Stability is same as the datum.
+-|Rugged  |0| Stability of the bot is same as the datum.
 
 
 
 Design idea no| Objective | Score given |Justification
 -|-|-|-
-2| Move on rough and uneven terrains|0 | 
--|Safe storage |14| 
--|Portability  |12| 
--|Rugged  |0| 
+2| Move on rough and uneven terrains|0 | Wheels perform better.
+-|Safe storage |14| There is lid provided for proper safety of samples.
+-|Portability  |12| Does not include complicated mechanism.
+-|Rugged  |0| Stability of the bot is as same as the datum.
 
 Design idea no| Objective | Score given |Justification
 -|-|-|-
