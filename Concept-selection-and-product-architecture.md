@@ -19,13 +19,16 @@ Rugged | 5
 ### PUGH chart
 Objectives | Weightage | Design idea 1 | Design idea 2 | Design idea 3 | Design idea 4
 -|-|-|-|-|-
-Move on rough and uneven terrains |8 |++ |+ |datum |0
-Safe storage |7 | | |datum |
-Portability |6 | | | datum|
-Rugged |5| | | datum|
+Move on rough and uneven terrains |8 |++ |0 |datum |0
+Safe storage |7 | 0|++ |datum |0
+Portability |6 |-|++ | datum|-
+Rugged |5| 0|0| datum|-
++Score|-|16|26|-|0
+-Score|-|6|0|-|-11
+Total|-|10|26|-|-11
 
 
-### The best concept selected is:
+### The best concept selected is: Design 2
 
 
 
