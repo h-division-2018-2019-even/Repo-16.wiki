@@ -50,7 +50,7 @@ Design idea no| Objective | Score given |Justification
 -|Portability  |12| Does not include complicated mechanism.
 -|Rugged  |0| Stability of the bot is as same as the datum.
 
-Design idea 3 is Datum
+##Design idea 3 is Datum
 
 Design idea no| Objective | Score given |Justification
 -|-|-|-
