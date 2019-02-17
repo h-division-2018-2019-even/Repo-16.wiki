@@ -34,7 +34,7 @@ Total|-|10|26|-|-11
 
 Design idea no| Objective | Score given |Justification
 -|-|-|-
-1| Move on rough and uneven terrains| | 
+1| Move on rough and uneven terrains| 16| 
 -|Safe storage | | 
 -|Portability  | | 
 -|Rugged  | | 
