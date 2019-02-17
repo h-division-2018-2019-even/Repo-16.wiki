@@ -69,14 +69,14 @@ Sl.no. | Sub system name
 
 
 
-## Sub system 1
+## Sub system 1:Commandment
 
-1|  Sub system 2 |  Sub system 3 |  Sub system 4
+1|  Obstacle Detection |  Digging |  Storage
 -|-|-|-
-Energy interaction | | | |
-Data interaction | | | |
-Material interaction | | | |
-Spatial interaction | | | |  
+Energy interaction | 1 | 1 | 1 | 
+Data interaction | 1 | 0 | 1 |
+Material interaction | 1 | 1 | 1 |
+Spatial interaction | 0 | 1 | 1 |  
 
 ## Sub system 2
 
