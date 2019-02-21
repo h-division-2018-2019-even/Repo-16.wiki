@@ -33,6 +33,10 @@ Total||10|26||-11
 ## Clustering of sub-functions and functions into sub system
 ![screenshot 6](https://user-images.githubusercontent.com/46992120/52914852-566df800-32f3-11e9-9020-5fb55c80cac5.png)
 
+## Component hierarchy
+![screenshot 3](https://user-images.githubusercontent.com/46992233/53148777-c6b99980-35d1-11e9-8a23-421699da0624.png)
+
+
 
 
 
@@ -62,6 +66,8 @@ Design idea no| Objective | Score given |Justification
 -|Safe storage |0 | Storage facility is same as that of the datum.
 -|Portability  |-6 | Includes complicated mechanism. 
 -|Rugged  |-5| Stability of the bot is less when compared to the datum.
+
+
 
 ## Identified subsystem list
 
