@@ -31,6 +31,8 @@ Total||10|26||-11
 ### The best concept selected is: Design 2
 
 ## Clustering of sub-functions and functions into sub system
+  ![capture](https://user-images.githubusercontent.com/46992233/53162020-26736d00-35f1-11e9-95c0-0f945b22612a.PNG)
+
 
  ## Functional Tree
 
