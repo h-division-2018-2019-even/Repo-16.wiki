@@ -82,14 +82,14 @@ Sl.no. | Sub system name
 1| Commandment
 2| Obstacle Detection
 3| Digging
-4| Storage
+4| Collection of sample and Storage
 
 
 
 
 ## Sub system 1:Commandment
 
-1|  Obstacle Detection |  Digging |  Storage
+1|  Obstacle Detection |  Digging |  Collection of sample and Storage
 -|-|-|-
 Energy interaction | 1 | 1 | 1 | 
 Data interaction | 1 | 0 | 1 |
@@ -98,7 +98,7 @@ Spatial interaction | 0 | 1 | 1 |
 
 ## Sub system 2:Obstacle detection
 
-2|  Commandment |  Digging |  Storage
+2|  Commandment |  Digging |   Collection of sample and Storage
 -|-|-|-
 Energy interaction | 1 | 0 | 0 |
 Data interaction | 1 | 1 | 1 |
@@ -107,14 +107,14 @@ Spatial interaction | 0 | 1 | 1 |
 
 ## Sub system 3:Digging
 
-3|  Commandment |  Obstacle |  Storage
+3|  Commandment |  Obstacle |   Collection of sample and Storage
 -|-|-|-
 Energy interaction | 1 | 1 | 0 |
 Data interaction | 1 | 1 | 1 |
 Material interaction | 0 | 1 | 1 |
 Spatial interaction | 0 | 1 | 1 |  
 
-## Sub system 4:Storage
+## Sub system 4: Collection of sample and Storage
 
 4|  Commandment |  Obstacle detection |  Digging
 -|-|-|-
