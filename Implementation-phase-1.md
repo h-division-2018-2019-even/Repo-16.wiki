@@ -16,5 +16,26 @@
 # Circuit diagram
 ![ckt](https://user-images.githubusercontent.com/46992120/54086654-5e104200-4371-11e9-96c4-92dfb5a9e49a.jpg)
 
+Sl.no. | Part name | Material with which part is made of | Desciption about the part | Quantity required
+-|-|-|-|-
+1|Diode rectifier|-|1-Amp/50V|2
+2|End channel MOSFET|-|60-V/30-Amp|2
+3|Resistor|-|10kohm|2
+4|Voltage regulator|-|5V|1
+5|Ceramic capacitor|-|100nF|1
+6|Electrolytic Capacitor|-|1microF|1
+7|DC motor|-|12V/10rpm|2
+8|Servo motor|-|12V|2
+9|IR sensor|-|-|1
+10|Adapter|-|12V|1
+11|Micro-controller|Arduino mega|AT2560|1
+12|Bread board|-|-|1
+13|Jumper wires|-|-|20
+14|Container|Acrylic sheet|-|-
+15|Scraper|steel|-|-
+16|Lid|Acrylic sheet|-|-
+
+
+
 
 
