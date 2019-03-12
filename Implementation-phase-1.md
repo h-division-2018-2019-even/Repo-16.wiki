@@ -35,6 +35,13 @@ Sl.no. | Part name | Material with which part is made of | Desciption about the 
 15|Scraper|steel|-|-
 16|Lid|Acrylic sheet|-|-
 
+# **FLOWCHARTS**
+
+**COMMANDMENT**
+
+
+![Screenshot (5)](https://user-images.githubusercontent.com/46992233/54221553-c00bab80-4519-11e9-8e7e-1a716acb5c62.png)
+
 
 
 
