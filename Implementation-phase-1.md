@@ -9,7 +9,7 @@
 ![3d9](https://user-images.githubusercontent.com/46992120/54086534-37054080-4370-11e9-9040-def244cfd9b2.jpg)
 ![3d11](https://user-images.githubusercontent.com/46992120/54086538-3cfb2180-4370-11e9-9583-aaf442f43c9e.jpg)
 
-# ** CIRCUIT DIAGRAM**
+#  CIRCUIT DIAGRAM
 ![ckt](https://user-images.githubusercontent.com/46992120/54086654-5e104200-4371-11e9-96c4-92dfb5a9e49a.jpg)
 
 # **BILL OF MATERIALS**
