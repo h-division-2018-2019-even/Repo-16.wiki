@@ -51,5 +51,10 @@ Sl.no. | Part name | Material with which part is made of | Desciption about the 
 
 ![Screenshot (9)](https://user-images.githubusercontent.com/46992233/54222228-feee3100-451a-11e9-893a-edfdf0b2af2c.png)
 
+**COLLECTION AND STORAGE OF SAMPLE**
+
+![Screenshot (11)](https://user-images.githubusercontent.com/46992233/54222421-64dab880-451b-11e9-99df-23a443f71146.png)
+
+
 
 
