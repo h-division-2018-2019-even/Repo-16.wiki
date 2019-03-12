@@ -1,8 +1,4 @@
 #  3D-Model
-![3d1](https://user-images.githubusercontent.com/46992120/54086517-23f27080-4370-11e9-86b0-407b6c96a4be.jpg)
-![3d3](https://user-images.githubusercontent.com/46992120/54086519-26ed6100-4370-11e9-891e-cb648fb42ecf.jpg)
-![3d5](https://user-images.githubusercontent.com/46992120/54086521-2a80e800-4370-11e9-9581-1bafabdb02f5.jpg)
-
 # Sub-systems
 ![3d7](https://user-images.githubusercontent.com/46992120/54086523-2ead0580-4370-11e9-9dd0-81bd3dee1154.jpg)
 ## Locomotion
