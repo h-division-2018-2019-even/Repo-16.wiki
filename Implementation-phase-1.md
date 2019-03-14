@@ -1,5 +1,5 @@
 #  3D-Model
-# Sub-systems
+#  Sub-systems
 ![3d7](https://user-images.githubusercontent.com/46992120/54086523-2ead0580-4370-11e9-9dd0-81bd3dee1154.jpg)
 ## Locomotion
 ![3d8](https://user-images.githubusercontent.com/46992120/54086532-3371b980-4370-11e9-8d8f-b591eb9db75a.jpg)
