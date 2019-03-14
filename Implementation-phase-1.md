@@ -10,6 +10,15 @@
 ![3d11](https://user-images.githubusercontent.com/46992120/54086538-3cfb2180-4370-11e9-9583-aaf442f43c9e.jpg)
 
 #  CIRCUIT DIAGRAM
+## Obstacle detection
+![Screenshot (6)](https://user-images.githubusercontent.com/46988960/54339934-3dd7d000-465c-11e9-852a-31023de748fe.png)
+## Locomotion
+![Screenshot (7)](https://user-images.githubusercontent.com/46988960/54339936-3f08fd00-465c-11e9-84dd-203762b5b1e5.png)
+## Safe storage
+![Screenshot (8)](https://user-images.githubusercontent.com/46988960/54339939-403a2a00-465c-11e9-8d11-6ea6f84e5948.png)
+## Digging
+![Screenshot (9)](https://user-images.githubusercontent.com/46988960/54339943-4203ed80-465c-11e9-89e7-bb1130a40589.png)
+
 ![ckt](https://user-images.githubusercontent.com/46992120/54086654-5e104200-4371-11e9-96c4-92dfb5a9e49a.jpg)
 
 # **BILL OF MATERIALS**
