@@ -8,6 +8,9 @@
 ## Collection of sample and Safe storage
 ![3d9](https://user-images.githubusercontent.com/46992120/54086534-37054080-4370-11e9-9040-def244cfd9b2.jpg)
 ![untitled](https://user-images.githubusercontent.com/46988960/54340347-306f1580-465d-11e9-9b3a-630ef5a30aa0.png)
+![untitled5](https://user-images.githubusercontent.com/46988960/54342362-40d5bf00-4662-11e9-9855-70241e95c132.png)
+
+
 
 #  CIRCUIT DIAGRAM
 ## Obstacle detection
