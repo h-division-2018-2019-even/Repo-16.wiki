@@ -1,0 +1,12 @@
+## SPRINT 2
+
+# OBSTACLE DETECTION
+
+FABRICATION PLAN
+* 2 Relays
+* Connecting wires
+* Ultrasonic sensor
+
+INTERACTION ASPECT DETAILS
+ENERGY INTERACTION
+* 
