@@ -9,4 +9,10 @@ FABRICATION PLAN
 
 INTERACTION ASPECT DETAILS
 ENERGY INTERACTION
-* 
+* Power bank to Arduino mega 2560
+* 12V battery to DC motors
+
+DATA INTERACTION
+* Program from arduino IDE to arduino 2560
+* MIT app to bluetooth
+* Bluetooth to Arduino mega 2560
