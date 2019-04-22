@@ -79,7 +79,7 @@ Design idea no| Objective | Score given |Justification
 
 Sl.no. | Sub system name
 -|-
-1| Commandment
+1| Commandment for locomotion
 2| Obstacle Detection
 3| Digging
 4| Collection of sample and Storage
@@ -87,7 +87,7 @@ Sl.no. | Sub system name
 
 
 
-## Sub system 1:Commandment
+## Sub system 1:Commandment for locomotion
 
 1|  Obstacle Detection |  Digging |  Collection of sample and Storage
 -|-|-|-
@@ -98,7 +98,7 @@ Spatial interaction | 0 | 1 | 1 |
 
 ## Sub system 2:Obstacle detection
 
-2|  Commandment |  Digging |   Collection of sample and Storage
+2|  Commandment for locomotion |  Digging |   Collection of sample and Storage
 -|-|-|-
 Energy interaction | 1 | 0 | 0 |
 Data interaction | 1 | 1 | 1 |
@@ -107,7 +107,7 @@ Spatial interaction | 0 | 1 | 1 |
 
 ## Sub system 3:Digging
 
-3|  Commandment |  Obstacle |   Collection of sample and Storage
+3|  Commandment for locomotion |  Obstacle |   Collection of sample and Storage
 -|-|-|-
 Energy interaction | 1 | 1 | 0 |
 Data interaction | 1 | 1 | 1 |
@@ -116,7 +116,7 @@ Spatial interaction | 0 | 1 | 1 |
 
 ## Sub system 4: Collection of sample and Storage
 
-4|  Commandment |  Obstacle detection |  Digging
+4|  Commandment for locomotion |  Obstacle detection |  Digging
 -|-|-|-
 Energy interaction | 1 | 1 | 1 |
 Data interaction | 1 | 1 | 1 |
