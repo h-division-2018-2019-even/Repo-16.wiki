@@ -40,7 +40,7 @@ Sl.no. | Part name | Material with which part is made of | Desciption about the 
 13|Jumper wires|-|-|20
 14|Container|Acrylic sheet|-|-
 15|Scraper|steel|-|-
-16|Lid|Acrylic sheet|-|-
+
 
 # **FLOWCHARTS**
 
