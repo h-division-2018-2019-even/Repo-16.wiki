@@ -33,7 +33,7 @@ Sl.no. | Part name | Material with which part is made of | Desciption about the 
 6|Electrolytic Capacitor|-|1microF|1
 7|DC motor|-|12V/10rpm|2
 8|Servo motor|-|12V|2
-9|IR sensor|-|-|1
+9|Ultrasonic sensor|-|-|1
 10|Adapter|-|12V|1
 11|Micro-controller|Arduino mega|AT2560|1
 12|Bread board|-|-|1
