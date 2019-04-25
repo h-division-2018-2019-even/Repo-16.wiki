@@ -1,15 +1,13 @@
 #  3D-Model
 #  Sub-systems
-![3d7](https://user-images.githubusercontent.com/46992120/54086523-2ead0580-4370-11e9-9dd0-81bd3dee1154.jpg)
+
 ## Locomotion
 ![3d8](https://user-images.githubusercontent.com/46992120/54086532-3371b980-4370-11e9-8d8f-b591eb9db75a.jpg)
 ## Digging
 ![3d10](https://user-images.githubusercontent.com/46992120/54086536-3a98c780-4370-11e9-8075-915e583da68a.jpg)
 ## Collection of sample and Safe storage
-![3d9](https://user-images.githubusercontent.com/46992120/54086534-37054080-4370-11e9-9040-def244cfd9b2.jpg)
-![untitled](https://user-images.githubusercontent.com/46988960/54340347-306f1580-465d-11e9-9b3a-630ef5a30aa0.png)
-![untitled5](https://user-images.githubusercontent.com/46988960/54342362-40d5bf00-4662-11e9-9855-70241e95c132.png)
 
+![untitled](https://user-images.githubusercontent.com/46988960/54340347-306f1580-465d-11e9-9b3a-630ef5a30aa0.png)
 
 
 #  CIRCUIT DIAGRAM
@@ -17,8 +15,7 @@
 ![Screenshot (6)](https://user-images.githubusercontent.com/46988960/54339934-3dd7d000-465c-11e9-852a-31023de748fe.png)
 ## Locomotion
 ![Screenshot (7)](https://user-images.githubusercontent.com/46988960/54339936-3f08fd00-465c-11e9-84dd-203762b5b1e5.png)
-## Safe storage
-![Screenshot (8)](https://user-images.githubusercontent.com/46988960/54339939-403a2a00-465c-11e9-8d11-6ea6f84e5948.png)
+
 ## Digging
 ![Screenshot (9)](https://user-images.githubusercontent.com/46988960/54339943-4203ed80-465c-11e9-89e7-bb1130a40589.png)
 
