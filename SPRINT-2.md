@@ -3,7 +3,7 @@
 # OBSTACLE DETECTION
 
 FABRICATION PLAN
-* 2 Relays
+
 * Connecting wires
 * Ultrasonic sensor
 
