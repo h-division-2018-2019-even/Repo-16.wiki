@@ -17,9 +17,9 @@ DATA INTERACTION
 * MIT app to bluetooth
 * Bluetooth to Arduino mega 2560
 
-PROGRAM
+### PROGRAM
 pinMode(trigPin,OUTPUT); 
- pinMode(echoPin,INPUT);
+pinMode(echoPin,INPUT);
 digitalWrite(trigPin,LOW);
 delay(1);
 digitalWrite(trigPin,HIGH);
