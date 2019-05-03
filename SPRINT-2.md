@@ -18,5 +18,15 @@ DATA INTERACTION
 * Bluetooth to Arduino mega 2560
 
 PROGRAM
+digitalWrite(trigPin,LOW);
+delay(1);
+digitalWrite(trigPin,HIGH);
+delay(5);
+digitalWrite(trigPin,LOW);
+duration=pulseIn(echoPin,HIGH);
+distance=(duration/2)/29.1;
+Serial.print(distance);
+Serial.println("CM");
 
-BUILT SUB SYSTEM PHOTO
+
+## BUILT SUB SYSTEM PHOTO
