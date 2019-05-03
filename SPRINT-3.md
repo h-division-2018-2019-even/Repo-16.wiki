@@ -18,4 +18,22 @@ DATA INTERACTION
 * MIT app to bluetooth
 * Bluetooth to Arduino mega 2560
 
-PROGRAM BUILT SUB SYSTEM PHOTO
+### PROGRAM
+ pinMode(4,OUTPUT);
+ pinMode(3,OUTPUT);
+ 
+ else if(data=='5')
+ {
+  digitalWrite(4,HIGH);
+  digitalWrite(3,LOW);
+ }
+
+ 
+
+ else if(data=='6')
+ {
+  digitalWrite(4,LOW);
+  digitalWrite(3,HIGH); 
+ }
+ 
+ BUILT SUB SYSTEM PHOTO
