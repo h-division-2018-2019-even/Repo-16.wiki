@@ -24,6 +24,37 @@ DATA INTERACTION
 * Bluetooth to Arduino mega 2560
 
 PROGRAM
+if(data=='1')
+ {
+  digitalWrite(12,LOW);
+  digitalWrite(11,HIGH);
+  digitalWrite(10,LOW);
+  digitalWrite(9,HIGH); 
+ }
+
+ else if(data=='2')
+ {
+  digitalWrite(12,HIGH);
+  digitalWrite(11,LOW);
+  digitalWrite(10,HIGH);
+  digitalWrite(9,LOW);
+ }
+
+ else if(data=='3')
+ {
+  digitalWrite(12,HIGH);
+  digitalWrite(11,HIGH);
+  digitalWrite(10,LOW);
+  digitalWrite(9,HIGH);
+ }
+
+  else if(data=='4')
+ {
+  digitalWrite(12,LOW);
+  digitalWrite(11,HIGH);
+  digitalWrite(10,HIGH);
+  digitalWrite(9,HIGH);
+ }
 BUILT SUB SYSTEM PHOTO
 
  
