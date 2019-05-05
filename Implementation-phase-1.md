@@ -44,7 +44,7 @@ Sl.no. | Part name | Material with which part is made of | Desciption about the 
 
 # **FLOWCHARTS**
 
-**COMMANDMENT FOR LOCOMOTION**
+**LOCOMOTION**
 
 
 ![Screenshot (5)](https://user-images.githubusercontent.com/46992233/54221553-c00bab80-4519-11e9-8e7e-1a716acb5c62.png)
@@ -58,7 +58,7 @@ Sl.no. | Part name | Material with which part is made of | Desciption about the 
 
 ![Screenshot (9)](https://user-images.githubusercontent.com/46992233/54222228-feee3100-451a-11e9-893a-edfdf0b2af2c.png)
 
-**COLLECTION AND STORAGE OF SAMPLE**
+**STORAGE**
 
 ![Screenshot (11)](https://user-images.githubusercontent.com/46992233/54222421-64dab880-451b-11e9-99df-23a443f71146.png)
 
