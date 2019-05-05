@@ -21,7 +21,7 @@
 2.Command the bot to move | Bot moves
 3.Controlling arms of Excavator | Arms move
  -|Digging
- -|Collects thee samples
+ -|Collects the samples
 4.Command the Bot to store collected samples | stores collected sample
 5.Commond the Bot to return | Bot returns
               
