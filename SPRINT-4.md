@@ -14,7 +14,7 @@ DATA INTERACTION
 * MIT app to bluetooth
 * Bluetooth to Arduino mega 2560
 
-### PROGRAM
+
 
 -
 ##  BUILT SUB SYSTEM PHOTO
