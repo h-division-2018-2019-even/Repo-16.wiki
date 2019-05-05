@@ -1,1 +1,3 @@
-As per our need statement given "EXACAVATION BOT" which can be helpful for collecting sample, we have designed a bot named Fossio bot. The bot designed has mainly four objectives  
+As per our need statement given "EXACAVATION BOT" which can be helpful for collecting sample, we have designed a bot named Fossio bot. The bot designed has mainly four objectives rugged in nature,sample storable,portable and move on rough & uneven terrains along with some of the constraints and functions.When the command is given to the bot it moves further and with the help of excavating tool is diggs and stores the sample in the storage compartment.The bot can be controlled by a mobile application through bluetooth.
+
+The bot is designed with simple mechanisms amd with maximum effictiveness and it is simple and portable with miminum cost effective.
