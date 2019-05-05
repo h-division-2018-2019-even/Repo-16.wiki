@@ -1,7 +1,7 @@
 ## Objectives:
 
 * Should be to move on rough and uneven terrains
-* Should have a safe storage compartment
+* Should have a storage compartment
 * Should be portable
 * Should be rugged in nature
 
@@ -11,7 +11,7 @@
 Objectives | Weightage
 -|-
 Move on rough and uneven terrains | 8
-Safe storage | 7
+Storage | 7
 Portability | 6
 Rugged | 5
 
@@ -20,7 +20,7 @@ Rugged | 5
 Objectives | Weightage | Design idea 1 | Design idea 2 | Design idea 3 | Design idea 4
 -|-|-|-|-|-
 Move on rough and uneven terrains |8 |++ |0 |datum |0
-Safe storage |7 | 0|++ |datum |0
+Storage |7 | 0|++ |datum |0
 Portability |6 |-|++ | datum|-
 Rugged |5| 0|0| datum|-
 +Score||16|26||0
