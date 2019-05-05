@@ -40,7 +40,7 @@ Based on mode of operation | Wireless and semi-automatic
 
 
 ## Identifying Client's objectives
-* It should be able to move on rough and uneven terrains(except on sand)
+* It should be able to move on rough and uneven terrains
 * It should have storage compartment
 * It should be portable
 * It should be rugged in nature
@@ -50,7 +50,7 @@ Based on mode of operation | Wireless and semi-automatic
 Objectives | move on rough and uneven terrains |  Storage compartments| Portable | Rugged in nature
 -|-|-|-|-
 move on rough and uneven terrains | * | 0 | 0 | 0
- Storage compartments | 1 | * | 1 | 0
+Storage compartments | 1 | * | 1 | 0
 Portable | 1 | 0 | * | 0
 Rugged in nature | 1 | 1 | 1 | *
 
@@ -60,11 +60,11 @@ Rugged in nature | 1 | 1 | 1 | *
 * Rugged in nature
 * Storage
 * Portable 
-* Move on rough and uneven terrains(except on sand) 
+* Move on rough and uneven terrains
 
 ## Version 1.1
 ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and store it ,the bot should be rugged in nature,it should have storage facility,it should be portable
-and be able to move on rough and uneven terrains(except on sand).
+and be able to move on rough and uneven terrains.
 
 
 ## Identifying constraints
@@ -78,7 +78,7 @@ and be able to move on rough and uneven terrains(except on sand).
 ## Version 1.2
 
 ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and store it ,the bot should be rugged in nature, it should have storage facility, it should be portable
-and be able to move on rough and uneven terrains(except on sand).It should not cost more than 4000,it should be able to store sample,weight should not exceed 3 kgs and it should dig 2 cm deep and dimensions of the bot should be 33 x 22 cm.
+and be able to move on rough and uneven terrains.It should not cost more than 4000,it should be able to store sample,weight should not exceed 3 kgs and it should dig 2 cm deep and dimensions of the bot should be 33 x 22 cm.
 
 ## Identifying functions
 
@@ -91,7 +91,7 @@ and be able to move on rough and uneven terrains(except on sand).It should not c
 ## Version 1.3
 
 ISRO in its chandrayaan project is willing to have an autonomous excavation bot which can be helpful for collecting samples and store it ,the bot should be rugged in nature, it should have storage facility, it should be portable
-and be able to move on rough and uneven terrains(except on sand).It should not cost more than 4000, it should be able to store sample,weight should not exceed 3 kgs, it should dig 2 cm deep and dimensions of the bot should be 33 x 22 cm. The bot should be able to detect if there are any obstacles and it should be tracked i.e.,use continuous tracked plates which are driven by wheels,the bot should be able to dig or excavate and should be able to collect and store the sample.
+and be able to move on rough and uneven terrains.It should not cost more than 4000, it should be able to store sample,weight should not exceed 3 kgs, it should dig 2 cm deep and dimensions of the bot should be 33 x 22 cm. The bot should be able to detect if there are any obstacles and it should be tracked i.e.,use continuous tracked plates which are driven by wheels,the bot should be able to dig or excavate and should be able to collect and store the sample.
 
 
 
