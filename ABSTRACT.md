@@ -1,0 +1,1 @@
+As per our need statement given "EXACAVATION BOT" which can be helpful for collecting sample, we have designed a bot named Fossio bot. The bot designed has mainly four objectives  
