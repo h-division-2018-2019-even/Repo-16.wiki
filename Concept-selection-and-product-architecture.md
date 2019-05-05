@@ -51,7 +51,7 @@ Total||10|26||-11
 Design idea no| Objective | Score given |Justification
 -|-|-|-
 1| Move on rough and uneven terrains| 16| Crawler is good for rough & uneven terrains. 
--|Safe storage |0 | There is no proper safety for storage of samples. 
+-|Storage |0 | There is no proper safety for storage of samples. 
 -|Portability  | -6| Heaviest among all.
 -|Rugged  |0| Stability of the bot is same as the datum.
 
@@ -60,7 +60,7 @@ Design idea no| Objective | Score given |Justification
 Design idea no| Objective | Score given |Justification
 -|-|-|-
 2| Move on rough and uneven terrains|0 | Wheels perform better.
--|Safe storage |14| There is lid provided for proper safety of samples.
+-|Storage |14| There is lid provided for proper safety of samples.
 -|Portability  |12| Does not include complicated mechanism.
 -|Rugged  |0| Stability of the bot is as same as the datum.
 
@@ -69,7 +69,7 @@ Design idea no| Objective | Score given |Justification
 Design idea no| Objective | Score given |Justification
 -|-|-|-
 4| Move on rough and uneven terrains|0| Wheels perform better.
--|Safe storage |0 | Storage facility is same as that of the datum.
+-|Storage |0 | Storage facility is same as that of the datum.
 -|Portability  |-6 | Includes complicated mechanism. 
 -|Rugged  |-5| Stability of the bot is less when compared to the datum.
 
@@ -79,7 +79,7 @@ Design idea no| Objective | Score given |Justification
 
 Sl.no. | Sub system name
 -|-
-1| Commandment for locomotion
+1| Locomotion
 2| Obstacle Detection
 3| Digging
 4| Collection of sample and Storage
@@ -87,7 +87,7 @@ Sl.no. | Sub system name
 
 
 
-## Sub system 1:Commandment for locomotion
+## Sub system 1:Locomotion
 
 1|  Obstacle Detection |  Digging |  Collection of sample and Storage
 -|-|-|-
@@ -98,7 +98,7 @@ Spatial interaction | 0 | 1 | 1 |
 
 ## Sub system 2:Obstacle detection
 
-2|  Commandment for locomotion |  Digging |   Collection of sample and Storage
+2|  Locomotion |  Digging |   Collection of sample and Storage
 -|-|-|-
 Energy interaction | 1 | 0 | 0 |
 Data interaction | 1 | 1 | 1 |
@@ -107,7 +107,7 @@ Spatial interaction | 0 | 1 | 1 |
 
 ## Sub system 3:Digging
 
-3|  Commandment for locomotion |  Obstacle |   Collection of sample and Storage
+3|  Locomotion |  Obstacle |   Collection of sample and Storage
 -|-|-|-
 Energy interaction | 1 | 1 | 0 |
 Data interaction | 1 | 1 | 1 |
@@ -116,7 +116,7 @@ Spatial interaction | 0 | 1 | 1 |
 
 ## Sub system 4: Collection of sample and Storage
 
-4|  Commandment for locomotion |  Obstacle detection |  Digging
+4|   Locomotion |  Obstacle detection |  Digging
 -|-|-|-
 Energy interaction | 1 | 1 | 1 |
 Data interaction | 1 | 1 | 1 |
