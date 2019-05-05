@@ -82,14 +82,14 @@ Sl.no. | Sub system name
 1| Locomotion
 2| Obstacle Detection
 3| Digging
-4| Collection of sample and Storage
+4| Storage
 
 
 
 
 ## Sub system 1:Locomotion
 
-1|  Obstacle Detection |  Digging |  Collection of sample and Storage
+1|  Obstacle Detection |  Digging |  Storage
 -|-|-|-
 Energy interaction | 1 | 1 | 1 | 
 Data interaction | 1 | 0 | 1 |
@@ -98,7 +98,7 @@ Spatial interaction | 0 | 1 | 1 |
 
 ## Sub system 2:Obstacle detection
 
-2|  Locomotion |  Digging |   Collection of sample and Storage
+2|  Locomotion |  Digging |   Storage
 -|-|-|-
 Energy interaction | 1 | 0 | 0 |
 Data interaction | 1 | 1 | 1 |
@@ -107,14 +107,14 @@ Spatial interaction | 0 | 1 | 1 |
 
 ## Sub system 3:Digging
 
-3|  Locomotion |  Obstacle |   Collection of sample and Storage
+3|  Locomotion |  Obstacle |   Storage
 -|-|-|-
 Energy interaction | 1 | 1 | 0 |
 Data interaction | 1 | 1 | 1 |
 Material interaction | 0 | 1 | 1 |
 Spatial interaction | 0 | 1 | 1 |  
 
-## Sub system 4: Collection of sample and Storage
+## Sub system 4:Storage
 
 4|   Locomotion |  Obstacle detection |  Digging
 -|-|-|-
